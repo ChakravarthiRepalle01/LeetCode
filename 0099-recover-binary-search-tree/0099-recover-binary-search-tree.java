@@ -15,31 +15,30 @@
  */
 class Solution {
     public void recoverTree(TreeNode root) {
-        ArrayList<TreeNode> nodes = new ArrayList<TreeNode>();
+
+        TreeNode nodes[] = new TreeNode[3];
 
         inOrder(root , nodes);
 
-        TreeNode node1 = null;
-        TreeNode node2 = null;
-    
-        for(int i = 1 ; i<nodes.size() ; i++) {
-            if(nodes.get(i-1).val > nodes.get(i).val) {
-                if(node1 == null) node1 = nodes.get(i-1);
-                node2 = nodes.get(i);
-            }
-        }
-
-        int temp = node1.val;
-        node1.val = node2.val;
-        node2.val = temp;
+        int temp = nodes[0].val;
+        nodes[0].val = nodes[1].val;
+        nodes[1].val = temp;
     }
 
-    public static void inOrder(TreeNode root, ArrayList<TreeNode> nodes) {
+    public static void inOrder(TreeNode root, TreeNode nodes[]) {
 
         if(root == null) return;
 
         inOrder(root.left , nodes);
-        nodes.add(root);
+
+        if(nodes[2] != null && nodes[2].val > root.val) {
+            if(nodes[0] == null) {
+                nodes[0] = nodes[2];
+            }
+            nodes[1] = root;
+        }
+        nodes[2] = root;
+
         inOrder(root.right , nodes);
     }
 
