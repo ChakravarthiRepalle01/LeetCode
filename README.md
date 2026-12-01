@@ -406,12 +406,14 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 ## Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1267-count-servers-that-communicate](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -419,6 +421,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 ## Binary Tree
 |  |
 | ------- |
+| [0099-recover-binary-search-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -549,4 +552,8 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0099-recover-binary-search-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0099-recover-binary-search-tree) |
 <!---LeetCode Topics End-->
