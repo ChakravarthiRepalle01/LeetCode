@@ -2,16 +2,16 @@ class Solution {
     public int minCostClimbingStairs(int[] cost) {
         int n = cost.length;
 
-        int dp[] = new int[n+1];
-
-        dp[0] = cost[0];
-        dp[1] = cost[1];
+        int prev2 = cost[0];
+        int prev1 = cost[1];
 
         for(int i = 2 ; i<=n ; i++) {
-            dp[i] = (i < n ? cost[i] : 0) + Math.min(dp[i-1] , dp[i-2]);
+            int curr = (i < n ? cost[i] : 0) + Math.min(prev1 , prev2);
+            prev2 = prev1;
+            prev1 = curr;
         }
 
-        return dp[n];
+        return prev1;
     }
 
     public static int memoize(int dp[] , int cost[] , int i) {
