@@ -60,6 +60,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Greedy
 |  |
@@ -461,6 +462,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3983-subsequence-after-one-replacement](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Pigeonhole Principle
 |  |
 | ------- |
