@@ -121,6 +121,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0046-permutations](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0090-subsets-ii) |
@@ -361,6 +362,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | ------- |
 | [0022-generate-parentheses](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0044-wildcard-matching) |
+| [0053-maximum-subarray](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0070-climbing-stairs) |
@@ -485,6 +487,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0053-maximum-subarray) |
 | [0912-sort-an-array](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
