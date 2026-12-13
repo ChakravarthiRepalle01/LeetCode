@@ -53,6 +53,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [1844-replace-all-digits-with-characters](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2063-vowels-of-all-substrings](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2063-vowels-of-all-substrings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
