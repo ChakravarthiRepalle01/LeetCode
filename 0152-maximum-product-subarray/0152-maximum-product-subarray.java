@@ -20,7 +20,7 @@ class Solution {
                 dpMin[i] = Math.min(nums[i] , Math.min(dpMax[i-1]*nums[i] , dpMin[i-1]*nums[i]));
             }
 
-            ans = Math.max(ans , Math.max(dpMax[i] , dpMin[i]));
+            ans = Math.max(ans , Math.max(dpMax[i] , dpMax[i]));
         }
 
         return ans;
