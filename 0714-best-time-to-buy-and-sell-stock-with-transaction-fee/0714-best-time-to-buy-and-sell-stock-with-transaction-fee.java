@@ -3,21 +3,6 @@ class Solution {
     public int maxProfit(int[] prices , int fee) {
         int n = prices.length;
 
-        // //Space Optimization
-        // //Time Complexity - O(n)
-        // //Space Complexity - O(1)
-        // int minValue = prices[0];
-        // int maxProfit = 0;
-
-        // for(int i = 1; i<n ; i++) {
-        //     if(prices[i] > minValue) {
-        //         maxProfit += (prices[i] - minValue);
-        //     }
-        //     minValue = prices[i];
-        // }   
-
-        // return maxProfit;
-
         //Tabulation
         //Time Complexity - O(n)
         //Space Complexity - O(n)
