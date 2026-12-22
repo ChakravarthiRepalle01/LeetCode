@@ -3,19 +3,31 @@ class Solution {
     public int maxProfit(int[] prices) {
         int n = prices.length;
 
+        //Tabulation
+        //Time Complexity - O(n)
+        //Space Complexity - O(n)
+        int dp[][] = new int[n+1][2];
+
+        for(int i = n-1 ; i>=0 ; i--) {
+            dp[i][1] = Math.max(-prices[i] + dp[i+1][0] , dp[i+1][1]);
+            dp[i][0] = Math.max(prices[i] + dp[i+1][1] , dp[i+1][0]);
+        }
+
+        return dp[0][1];
+
         //Memoization
         //Time Complexity - O(n)
         //Space Complexity - O(n + n)
-        int dp[][] = new int[n][2];
+        // int dp[][] = new int[n][2];
 
-        for(int i = 0 ; i<n ; i++) {
-            dp[i][0] = -1;
-            dp[i][1] = -1;
-        }
+        // for(int i = 0 ; i<n ; i++) {
+        //     dp[i][0] = -1;
+        //     dp[i][1] = -1;
+        // }
 
-        dp[0][1] = memoize(prices , 0 , 1 , dp , n);
+        // dp[0][1] = memoize(prices , 0 , 1 , dp , n);
 
-        return dp[0][1];
+        // return dp[0][1];
 
         //Brute Force
         //Time Complexity - O(2^n)
