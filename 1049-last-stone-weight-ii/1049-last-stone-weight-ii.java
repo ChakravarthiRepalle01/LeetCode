@@ -9,16 +9,36 @@ class Solution {
 
         int target = totalSum/2;
 
-        //Memoization
+        //Tabulation
         //Time Complexity - O(n*target)
         //Space Complexity - O(n*target)
-        int dp[][] = new int[n+1][target+1];
+        int dp[][] = new int[n + 1][target + 1];
 
-        for(int d[] : dp) Arrays.fill(d , -1);
+        for(int t = stones[0] ; t <= target ; t++) dp[0][t] = stones[0];
 
-        dp[n-1][target] = memoize(stones , dp , target , n-1);
+        for(int idx = 1 ; idx < n ; idx++) {
+            for(int t = 1 ; t<=target ; t++) {
+                int notTake = dp[idx - 1][t];
+                int take = 0;
+                
+                if(stones[idx] <= t) take = stones[idx] + dp[idx - 1][t - stones[idx]];
+
+                dp[idx][t] = Math.max(take , notTake);
+            }
+        }
 
         return (totalSum - 2*dp[n-1][target]);
+
+        // //Memoization
+        // //Time Complexity - O(n*target)
+        // //Space Complexity - O(n*target)
+        // int dp[][] = new int[n+1][target+1];
+
+        // for(int d[] : dp) Arrays.fill(d , -1);
+
+        // dp[n-1][target] = memoize(stones , dp , target , n-1);
+
+        // return (totalSum - 2*dp[n-1][target]);
 
         //Brute Force
         // findAllSubsets(stones , n , 0 , 0 , target);
