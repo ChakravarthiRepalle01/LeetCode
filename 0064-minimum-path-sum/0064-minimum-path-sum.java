@@ -4,29 +4,56 @@ class Solution {
         int m = grid.length;
         int n = grid[0].length;
 
-        //Tabulation
+        //Space Optimization
 
-        int dp[][] = new int[m][n];
-
-        dp[0][0] = grid[0][0];
+        int dp[] = new int[n];
+        dp[0] = grid[0][0];
 
         for(int i = 0 ; i<m ; i++) {
+            int cur[] = new int[n];
             for(int j = 0 ; j<n ; j++) {
-                if(i == 0 && j == 0) continue;
+                if(i == 0 && j == 0) {
+                    cur[0] = grid[0][0];
+                    continue;   
+                }
 
-                dp[i][j] = grid[i][j];
+                cur[j] = grid[i][j];
 
                 int case1 = Integer.MAX_VALUE;
                 int case2 = Integer.MAX_VALUE;
-                
-                if(i > 0) case1 = dp[i-1][j];
-                if(j > 0) case2 = dp[i][j-1];
 
-                dp[i][j] += Math.min(case1 , case2);
+                if(i > 0) case1 = dp[j];
+                if(j > 0) case2 = cur[j-1];
+
+                cur[j] += Math.min(case1 , case2);
             }
+            dp = cur;
         }
 
-        return dp[m-1][n-1];
+        return dp[n-1];
+
+        //Tabulation
+        // int dp[][] = new int[m][n];
+
+        // dp[0][0] = grid[0][0];
+
+        // for(int i = 0 ; i<m ; i++) {
+        //     for(int j = 0 ; j<n ; j++) {
+        //         if(i == 0 && j == 0) continue;
+
+        //         dp[i][j] = grid[i][j];
+
+        //         int case1 = Integer.MAX_VALUE;
+        //         int case2 = Integer.MAX_VALUE;
+
+        //         if(i > 0) case1 = dp[i-1][j];
+        //         if(j > 0) case2 = dp[i][j-1];
+
+        //         dp[i][j] += Math.min(case1 , case2);
+        //     }
+        // }
+
+        // return dp[m-1][n-1];
 
         //Memoization
         //O(m*n) O(m*n + m + n)
