@@ -4,15 +4,36 @@ class Solution {
     public int coinChange(int[] coins, int amount) {
         int n = coins.length;
 
-        //Memoize
-        //represents upto idx i no of coins needed to get amount j
+        //Tabulation
+
         int dp[][] = new int[n][amount+1];
 
-        for(int d[] : dp) Arrays.fill(d , -1);
+        for(int idx = 0 ; idx<n ; idx++) {
+            for(int money = 1 ; money <= amount ; money++) {
+                int case1 , case2;
+                case1 = case2 = INF;
 
-        dp[n-1][amount] = memoize(coins , amount , dp , n-1);
+                if(idx > 0) case1 = dp[idx-1][money];
+
+                if(coins[idx] <= money) {
+                    case2 = 1 + dp[idx][money - coins[idx]];
+                }
+
+                dp[idx][money] = Math.min(case1 , case2);
+            }
+        }
 
         return dp[n-1][amount] >= INF ? -1 : dp[n-1][amount];
+
+        //Memoize
+        //represents upto idx i no of coins needed to get amount j
+        // int dp[][] = new int[n][amount+1];
+
+        // for(int d[] : dp) Arrays.fill(d , -1);
+
+        // dp[n-1][amount] = memoize(coins , amount , dp , n-1);
+
+        // return dp[n-1][amount] >= INF ? -1 : dp[n-1][amount];
 
         //Brute Force
         // findAllWays(coins , amount , 0 , n-1);
