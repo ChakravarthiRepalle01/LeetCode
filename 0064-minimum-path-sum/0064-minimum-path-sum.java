@@ -4,15 +4,40 @@ class Solution {
         int m = grid.length;
         int n = grid[0].length;
 
-        //Memoization
-        //represents minPathSum to reach i,j
+        //Tabulation
+
         int dp[][] = new int[m][n];
 
-        for(int d[] : dp) Arrays.fill(d , -1);
+        dp[0][0] = grid[0][0];
 
-        dp[m-1][n-1] = memoize(grid , dp , m-1 , n-1);
+        for(int i = 0 ; i<m ; i++) {
+            for(int j = 0 ; j<n ; j++) {
+                if(i == 0 && j == 0) continue;
+
+                dp[i][j] = grid[i][j];
+
+                int case1 = Integer.MAX_VALUE;
+                int case2 = Integer.MAX_VALUE;
+                
+                if(i > 0) case1 = dp[i-1][j];
+                if(j > 0) case2 = dp[i][j-1];
+
+                dp[i][j] += Math.min(case1 , case2);
+            }
+        }
 
         return dp[m-1][n-1];
+
+        //Memoization
+        //O(m*n) O(m*n + m + n)
+        //represents minPathSum to reach i,j
+        // int dp[][] = new int[m][n];
+
+        // for(int d[] : dp) Arrays.fill(d , -1);
+
+        // dp[m-1][n-1] = memoize(grid , dp , m-1 , n-1);
+
+        // return dp[m-1][n-1];
 
         // //Brute Force
         // //O(2^m) O(n)
