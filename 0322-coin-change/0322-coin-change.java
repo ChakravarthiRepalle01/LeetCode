@@ -4,26 +4,47 @@ class Solution {
     public int coinChange(int[] coins, int amount) {
         int n = coins.length;
 
-        //Tabulation
+        //Space Optimization
+        int dp[] = new int[amount + 1];
 
-        int dp[][] = new int[n][amount+1];
-
-        for(int idx = 0 ; idx<n ; idx++) {
+        for(int idx = 0 ; idx < n ; idx++) {
+            int cur[] = new int[amount + 1];
             for(int money = 1 ; money <= amount ; money++) {
                 int case1 , case2;
                 case1 = case2 = INF;
 
-                if(idx > 0) case1 = dp[idx-1][money];
+                if(idx > 0) case1 = dp[money];
 
                 if(coins[idx] <= money) {
-                    case2 = 1 + dp[idx][money - coins[idx]];
+                    case2 = 1 + cur[money-coins[idx]];
                 }
 
-                dp[idx][money] = Math.min(case1 , case2);
+                cur[money] = Math.min(case1 , case2);
             }
+            dp = cur;
         }
 
-        return dp[n-1][amount] >= INF ? -1 : dp[n-1][amount];
+        return dp[amount] >= INF ? -1 : dp[amount];
+
+        //Tabulation
+        // int dp[][] = new int[n][amount+1];
+
+        // for(int idx = 0 ; idx<n ; idx++) {
+        //     for(int money = 1 ; money <= amount ; money++) {
+        //         int case1 , case2;
+        //         case1 = case2 = INF;
+
+        //         if(idx > 0) case1 = dp[idx-1][money];
+
+        //         if(coins[idx] <= money) {
+        //             case2 = 1 + dp[idx][money - coins[idx]];
+        //         }
+
+        //         dp[idx][money] = Math.min(case1 , case2);
+        //     }
+        // }
+
+        // return dp[n-1][amount] >= INF ? -1 : dp[n-1][amount];
 
         //Memoize
         //represents upto idx i no of coins needed to get amount j
