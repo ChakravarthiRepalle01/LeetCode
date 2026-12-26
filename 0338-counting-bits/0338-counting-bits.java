@@ -1,13 +1,18 @@
 class Solution {
     public int[] countBits(int n) {
-        int result[] = new int[n+1];
+        int ans[] = new int[n+1];
 
-        result[0] = 0;
+        for(int i = 0 ; i<=n ; i++) {
+            int totalOnes = 0;
+            int temp = i;
 
-        for(int i = 1 ; i<=n ; i++) {
-            result[i] = result[i >> 1] + (i & 1);
+            while(temp > 0) {
+                totalOnes += temp%2;
+                temp /= 2;
+            }
+
+            ans[i] = totalOnes;
         }
-
-        return result;
+        return ans;
     }
 }
