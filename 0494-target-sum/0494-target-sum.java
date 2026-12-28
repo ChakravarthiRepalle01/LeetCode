@@ -1,0 +1,54 @@
+class Solution {
+    int totalCnt = 0;
+    public int findTargetSumWays(int[] nums, int target) {
+        int n = nums.length;
+
+        //Memoization
+        // from idx 0 ... idx , count of expressions that makes target
+
+        int dp[][] = new int[n][2001];
+
+        for(int d[] : dp) Arrays.fill(d , -1);
+
+        dp[n-1][target+1000] = memoize(nums , target + 1000 , dp , n-1);
+
+        return dp[n-1][target + 1000];
+
+        //Brute Force
+        //O(2^n) O(n)
+        // findAllExpressions(nums , target , n-1);
+        // return totalCnt;
+    }
+
+    public int memoize(int nums[] , int target , int dp[][] , int idx) {
+
+        if(target < 0 || target >= 2001) return 0;
+
+        if(idx == 0) {
+            int ways = 0;
+            if((target - nums[idx]) == 1000) ways++;
+            if((target + nums[idx]) == 1000) ways++;
+            return ways;
+        }
+
+        if(dp[idx][target] != -1) return dp[idx][target];
+
+        int case1 = memoize(nums , target - nums[idx] , dp , idx - 1);
+        int case2 = memoize(nums , target + nums[idx] , dp , idx - 1);
+
+        dp[idx][target] = case1 + case2;
+
+        return dp[idx][target];
+    }
+
+    public void findAllExpressions(int nums[] , int target , int idx) {
+        if(idx < 0) {
+            if(target == 0) totalCnt++;
+            return;
+        }
+
+        findAllExpressions(nums , target - nums[idx] , idx - 1);
+        findAllExpressions(nums , target + nums[idx] , idx - 1);
+    }
+
+}
