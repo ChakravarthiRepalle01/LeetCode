@@ -150,6 +150,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0442-find-all-duplicates-in-an-array](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0704-binary-search](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0704-binary-search) |
@@ -273,6 +274,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0051-n-queens](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
@@ -393,6 +395,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0322-coin-change](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0322-coin-change) |
 | [0338-counting-bits](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1049-last-stone-weight-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1049-last-stone-weight-ii) |
@@ -424,6 +427,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | ------- |
 | [0322-coin-change](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
@@ -566,6 +570,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1049-last-stone-weight-ii) |
 ## Design
 |  |
