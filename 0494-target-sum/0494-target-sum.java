@@ -3,16 +3,32 @@ class Solution {
     public int findTargetSumWays(int[] nums, int target) {
         int n = nums.length;
 
-        //Memoization
-        // from idx 0 ... idx , count of expressions that makes target
+        //Tabulation
 
         int dp[][] = new int[n][2001];
 
-        for(int d[] : dp) Arrays.fill(d , -1);
+        if(1000 + nums[0] < 2001) dp[0][nums[0]+1000] += 1;
+        if(1000 - nums[0] >= 0) dp[0][-nums[0]+1000] += 1;
 
-        dp[n-1][target+1000] = memoize(nums , target + 1000 , dp , n-1);
+        for(int idx = 1 ; idx < n ; idx++) {
+            for(int t = 0 ; t < 2001 ; t++) {
+                if(t >= nums[idx]) dp[idx][t] += dp[idx-1][t-nums[idx]];
+                if((t + nums[idx]) < 2001) dp[idx][t] += dp[idx-1][t+nums[idx]];
+            }
+        }
 
         return dp[n-1][target + 1000];
+
+        //Memoization
+        // from idx 0 ... idx , count of expressions that makes target
+
+        // int dp[][] = new int[n][2001];
+
+        // for(int d[] : dp) Arrays.fill(d , -1);
+
+        // dp[n-1][target+1000] = memoize(nums , target + 1000 , dp , n-1);
+
+        // return dp[n-1][target + 1000];
 
         //Brute Force
         //O(2^n) O(n)
@@ -21,7 +37,6 @@ class Solution {
     }
 
     public int memoize(int nums[] , int target , int dp[][] , int idx) {
-
         if(target < 0 || target >= 2001) return 0;
 
         if(idx == 0) {
