@@ -6,10 +6,10 @@ class Solution {
 
         int median = nums[n/2];
 
-        int minMoves = 0;
+        int totalMoves = 0;
 
-        for(int i = 0 ; i<n ; i++) minMoves += Math.abs(nums[i] - median);
+        for(int i = 0 ; i<n ; i++) totalMoves += Math.abs(nums[i] - median);
 
-        return minMoves;
+        return totalMoves;
     }
 }
