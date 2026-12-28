@@ -3,21 +3,38 @@ class Solution {
     public int findTargetSumWays(int[] nums, int target) {
         int n = nums.length;
 
-        //Tabulation
+        //Space Optimization
 
-        int dp[][] = new int[n][2001];
+        int dp[] = new int[2001];
 
-        if(1000 + nums[0] < 2001) dp[0][nums[0]+1000] += 1;
-        if(1000 - nums[0] >= 0) dp[0][-nums[0]+1000] += 1;
+        if(1000 + nums[0] < 2001) dp[nums[0]+1000] += 1;
+        if(1000 - nums[0] >= 0) dp[-nums[0]+1000] += 1;
 
         for(int idx = 1 ; idx < n ; idx++) {
+            int cur[] = new int[2001];
             for(int t = 0 ; t < 2001 ; t++) {
-                if(t >= nums[idx]) dp[idx][t] += dp[idx-1][t-nums[idx]];
-                if((t + nums[idx]) < 2001) dp[idx][t] += dp[idx-1][t+nums[idx]];
+                if(t >= nums[idx]) cur[t] += dp[t-nums[idx]];
+                if((t + nums[idx]) < 2001) cur[t] += dp[t+nums[idx]];
             }
+            dp = cur;
         }
 
-        return dp[n-1][target + 1000];
+        return dp[target + 1000];
+
+        //Tabulation
+        // int dp[][] = new int[n][2001];
+
+        // if(1000 + nums[0] < 2001) dp[0][nums[0]+1000] += 1;
+        // if(1000 - nums[0] >= 0) dp[0][-nums[0]+1000] += 1;
+
+        // for(int idx = 1 ; idx < n ; idx++) {
+        //     for(int t = 0 ; t < 2001 ; t++) {
+        //         if(t >= nums[idx]) dp[idx][t] += dp[idx-1][t-nums[idx]];
+        //         if((t + nums[idx]) < 2001) dp[idx][t] += dp[idx-1][t+nums[idx]];
+        //     }
+        // }
+
+        // return dp[n-1][target + 1000];
 
         //Memoization
         // from idx 0 ... idx , count of expressions that makes target
