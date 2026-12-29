@@ -3,15 +3,37 @@ class Solution {
     public int change(int amount, int[] coins) {
         int n = coins.length;
 
-        //Memoization
+        //Tabulation
 
         int dp[][] = new int[n][amount + 1];
 
-        for(int d[] : dp) Arrays.fill(d , -1);
+        for(int a = coins[0] ; a <= amount ; a += coins[0]) {
+            dp[0][a]++;
+        }
 
-        dp[n-1][amount] = memoize(amount , coins , dp , n-1);
+        for(int i = 0 ; i<n ; i++) dp[i][0]++;
+
+        for(int idx = 1 ; idx < n ; idx++) {
+            for(int a = 0 ; a <= amount ; a++) {
+                int notPick = dp[idx - 1][a];
+                int pick  = 0;
+
+                if(a >= coins[idx]) pick = dp[idx][a - coins[idx]];
+
+                dp[idx][a] = (pick + notPick);
+            }
+        }
 
         return dp[n-1][amount];
+
+        //Memoization
+        // int dp[][] = new int[n][amount + 1];
+
+        // for(int d[] : dp) Arrays.fill(d , -1);
+
+        // dp[n-1][amount] = memoize(amount , coins , dp , n-1);
+
+        // return dp[n-1][amount];
 
         //Brute Force
         // findAllWays(amount , coins , n-1);
