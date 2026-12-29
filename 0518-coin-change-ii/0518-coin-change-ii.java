@@ -3,28 +3,54 @@ class Solution {
     public int change(int amount, int[] coins) {
         int n = coins.length;
 
-        //Tabulation
+        //Space Optimization
 
-        int dp[][] = new int[n][amount + 1];
+        int dp[] = new int[amount + 1];
 
         for(int a = coins[0] ; a <= amount ; a += coins[0]) {
-            dp[0][a]++;
+            dp[a]++;
         }
-
-        for(int i = 0 ; i<n ; i++) dp[i][0]++;
+        
+        dp[0]++;
 
         for(int idx = 1 ; idx < n ; idx++) {
+            int cur[] = new int[amount + 1];
+            cur[0]++;
             for(int a = 0 ; a <= amount ; a++) {
-                int notPick = dp[idx - 1][a];
+                int notPick = dp[a];
                 int pick  = 0;
 
-                if(a >= coins[idx]) pick = dp[idx][a - coins[idx]];
+                if(a >= coins[idx]) pick = cur[a - coins[idx]];
 
-                dp[idx][a] = (pick + notPick);
+                cur[a] = (pick + notPick);
             }
+            dp = cur;
         }
 
-        return dp[n-1][amount];
+        return dp[amount];
+
+        //Tabulation
+
+        // int dp[][] = new int[n][amount + 1];
+
+        // for(int a = coins[0] ; a <= amount ; a += coins[0]) {
+        //     dp[0][a]++;
+        // }
+
+        // for(int i = 0 ; i<n ; i++) dp[i][0]++;
+
+        // for(int idx = 1 ; idx < n ; idx++) {
+        //     for(int a = 0 ; a <= amount ; a++) {
+        //         int notPick = dp[idx - 1][a];
+        //         int pick  = 0;
+
+        //         if(a >= coins[idx]) pick = dp[idx][a - coins[idx]];
+
+        //         dp[idx][a] = (pick + notPick);
+        //     }
+        // }
+
+        // return dp[n-1][amount];
 
         //Memoization
         // int dp[][] = new int[n][amount + 1];
