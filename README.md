@@ -152,6 +152,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0704-binary-search](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0713-subarray-product-less-than-k) |
@@ -396,6 +397,7 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0338-counting-bits](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0518-coin-change-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [1049-last-stone-weight-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1049-last-stone-weight-ii) |
@@ -428,11 +430,13 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | [0322-coin-change](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0518-coin-change-ii) |
 ## Memoization
 |  |
 | ------- |
