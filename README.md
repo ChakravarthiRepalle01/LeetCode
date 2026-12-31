@@ -619,4 +619,8 @@ Data Structures &amp; Algorithms solutions on LeetCode focused on optimal time a
 | ------- |
 | [0099-recover-binary-search-tree](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0099-recover-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/0938-range-sum-of-bst) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/ChakravarthiRepalle01/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
